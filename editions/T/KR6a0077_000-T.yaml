@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6a0077/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 尊上經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0077.xml
+    old_id: T01n0077
+hash: sha256:56864c173e94ed405291580190af3cbda7338e0a691f435e3bcde17c2d210a31
